@@ -1,0 +1,5 @@
+{
+  "name": "ESG Trend Tracker AI Tool_v1.2 beta",
+  "description": "An automated ESG news collection tool that aggregates significant global updates, regulations, and corporate shifts into a Notion-ready weekly report.",
+  "requestFramePermissions": []
+}
